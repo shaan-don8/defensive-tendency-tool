@@ -1,0 +1,103 @@
+nflverse_game_id,play_id,season,week,posteam,defteam,play_type,down,ydstogo,participation_joined,ftn_joined,desc
+2022_01_JAX_WAS,2529.0,2022,1,JAX,WAS,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 16-T.Lawrence pass to 17-E.Engram is incomplete. ATTEMPT FAILS.
+2022_01_JAX_WAS,4257.0,2022,1,WAS,JAX,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 11-C.Wentz pass to 23-J.McKissic is complete. ATTEMPT SUCCEEDS.
+2022_01_NO_ATL,3238.0,2022,1,NO,ATL,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 2-J.Winston pass to 12-C.Olave is complete. ATTEMPT SUCCEEDS.
+2022_01_NO_ATL,3696.0,2022,1,NO,ATL,run,,0.0,True,False,"TWO-POINT CONVERSION ATTEMPT. 22-M.Ingram rushes right end. ATTEMPT FAILS. Penalty on NO-82-A.Trautman, Illegal Shift, declined."
+2022_01_NYG_TEN,3624.0,2022,1,NYG,TEN,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 8-D.Jones pass to 26-S.Barkley is complete. ATTEMPT SUCCEEDS.
+2022_02_ARI_LV,3394.0,2022,2,ARI,LV,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 1-K.Murray rushes left end. ATTEMPT SUCCEEDS.
+2022_02_ATL_LA,3267.0,2022,2,ATL,LA,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 1-M.Mariota pass to 5-D.London is complete. ATTEMPT SUCCEEDS.
+2022_02_CIN_DAL,3547.0,2022,2,CIN,DAL,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 9-J.Burrow pass to 83-T.Boyd is complete. ATTEMPT SUCCEEDS.
+2022_02_NE_PIT,2970.0,2022,2,PIT,NE,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 10-M.Trubisky pass to 18-D.Johnson is complete. ATTEMPT SUCCEEDS.
+2022_02_WAS_DET,3158.0,2022,2,WAS,DET,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 11-C.Wentz pass to 1-J.Dotson is incomplete. ATTEMPT FAILS.
+2022_03_BAL_NE,2965.0,2022,3,NE,BAL,pass,,0.0,True,False,"TWO-POINT CONVERSION ATTEMPT. 10-M.Jones pass to 38-R.Stevenson is complete. ATTEMPT SUCCEEDS. The Replay Official reviewed the runner was not down by contact ruling, and the play was REVERSED. TWO-POINT CONVERSION ATTEMPT. 10-M.Jones pass to 38-R.Stevenson is complete. ATTEMPT FAILS."
+2022_03_GB_TB,3913.0,2022,3,TB,GB,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 12-T.Brady pass to 17-R.Gage is incomplete. ATTEMPT FAILS.
+2022_03_JAX_LAC,2961.0,2022,3,JAX,LAC,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 16-T.Lawrence pass to 17-E.Engram is complete. ATTEMPT SUCCEEDS.
+2022_03_KC_IND,1704.0,2022,3,KC,IND,pass,,0.0,True,False,"TWO-POINT CONVERSION ATTEMPT. 15-P.Mahomes pass to 87-T.Kelce is complete. ATTEMPT SUCCEEDS. The Replay Official reviewed the runner broke the plane ruling, and the play was Upheld. The ruling on the field stands."
+2022_03_NO_CAR,3207.0,2022,3,CAR,NO,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 22-C.McCaffrey rushes up the middle. ATTEMPT FAILS.
+2022_03_PHI_WAS,4172.0,2022,3,WAS,PHI,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 11-C.Wentz pass to 23-J.McKissic is incomplete. ATTEMPT FAILS.
+2022_03_SF_DEN,3634.0,2022,3,DEN,SF,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 3-R.Wilson pass to 33-J.Williams is incomplete. ATTEMPT FAILS.
+2022_04_ARI_CAR,3519.0,2022,4,ARI,CAR,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 1-K.Murray is sacked. ATTEMPT FAILS.
+2022_04_ARI_CAR,3792.0,2022,4,CAR,ARI,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 6-B.Mayfield pass to 12-S.Smith is incomplete. ATTEMPT FAILS.
+2022_04_MIN_NO,3282.0,2022,4,NO,MIN,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 14-A.Dalton pass to 5-J.Landry is complete. ATTEMPT SUCCEEDS.
+2022_04_SEA_DET,2695.0,2022,4,DET,SEA,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 16-J.Goff rushes left tackle. ATTEMPT SUCCEEDS.
+2022_04_SEA_DET,3263.0,2022,4,DET,SEA,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 16-J.Goff pass to 88-T.Hockenson is complete. ATTEMPT SUCCEEDS.
+2022_05_ATL_TB,2688.0,2022,5,TB,ATL,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 12-T.Brady pass to 17-R.Gage is complete. ATTEMPT SUCCEEDS.
+2022_05_ATL_TB,3759.0,2022,5,ATL,TB,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 1-M.Mariota pass to 12-K.Hodge is complete. ATTEMPT SUCCEEDS.
+2022_05_CHI_MIN,2319.0,2022,5,CHI,MIN,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 1-J.Fields pass to 18-D.Pettis is complete. ATTEMPT FAILS.
+2022_05_LV_KC,3490.0,2022,5,KC,LV,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 15-P.Mahomes pass to 9-J.Smith-Schuster is incomplete. ATTEMPT FAILS.
+2022_05_LV_KC,3704.0,2022,5,LV,KC,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 28-J.Jacobs rushes up the middle. ATTEMPT FAILS.
+2022_05_SEA_NO,3597.0,2022,5,SEA,NO,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 7-G.Smith pass to 14-D.Metcalf is incomplete. ATTEMPT FAILS.
+2022_05_SEA_NO,4109.0,2022,5,NO,SEA,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 22-M.Ingram rushes right guard. ATTEMPT SUCCEEDS.
+2022_05_SF_CAR,2336.0,2022,5,CAR,SF,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 22-C.McCaffrey rushes right guard. ATTEMPT FAILS.
+2022_06_CIN_NO,3809.0,2022,6,CIN,NO,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 9-J.Burrow pass to 83-T.Boyd is incomplete. ATTEMPT FAILS.
+2022_06_DAL_PHI,3339.0,2022,6,PHI,DAL,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 26-M.Sanders rushes up the middle. ATTEMPT FAILS.
+2022_06_JAX_IND,2771.0,2022,6,IND,JAX,pass,,0.0,True,False,"TWO-POINT CONVERSION ATTEMPT. 2-M.Ryan pass to 11-M.Pittman is complete. ATTEMPT SUCCEEDS. The Replay Official reviewed the pass completion ruling, and the play was REVERSED. TWO-POINT CONVERSION ATTEMPT. 2-M.Ryan pass to 11-M.Pittman is incomplete. ATTEMPT FAILS."
+2022_06_JAX_IND,3818.0,2022,6,JAX,IND,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 16-T.Lawrence pass to 17-E.Engram is incomplete. ATTEMPT FAILS.
+2022_06_JAX_IND,4147.0,2022,6,IND,JAX,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 30-P.Lindsay rushes up the middle. ATTEMPT SUCCEEDS.
+2022_06_NE_CLE,3769.0,2022,6,CLE,NE,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 7-J.Brissett pass to 88-H.Bryant is incomplete. ATTEMPT FAILS.
+2022_06_WAS_CHI,3195.0,2022,6,WAS,CHI,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 11-C.Wentz pass to 10-C.Samuel is incomplete. ATTEMPT FAILS.
+2022_07_NO_ARI,1543.0,2022,7,ARI,NO,run,,0.0,True,False,"TWO-POINT CONVERSION ATTEMPT. 26-E.Benjamin rushes left end. ATTEMPT SUCCEEDS. The Replay Official reviewed the runner broke the plane ruling, and the play was Upheld. The ruling on the field stands."
+2022_07_NO_ARI,1811.0,2022,7,ARI,NO,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 1-K.Murray pass to 86-Z.Ertz is complete. ATTEMPT SUCCEEDS.
+2022_07_NYG_JAX,486.0,2022,7,JAX,NYG,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 1-T.Etienne rushes right guard. ATTEMPT SUCCEEDS.
+2022_08_BAL_TB,4313.0,2022,8,TB,BAL,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 29-R.White rushes right guard. ATTEMPT FAILS.
+2022_08_CAR_ATL,2935.0,2022,8,CAR,ATL,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 33-D.Foreman rushes right guard. ATTEMPT SUCCEEDS.
+2022_08_CHI_DAL,2634.0,2022,8,CHI,DAL,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 1-J.Fields is sacked. ATTEMPT FAILS.
+2022_08_CHI_DAL,3387.0,2022,8,CHI,DAL,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 1-J.Fields pass to 11-D.Mooney is incomplete. ATTEMPT FAILS.
+2022_08_CIN_CLE,1416.0,2022,8,CLE,CIN,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 24-N.Chubb rushes left end. ATTEMPT SUCCEEDS.
+2022_09_MIA_CHI,2101.0,2022,9,CHI,MIA,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 1-J.Fields pass to 88-T.Wesco is complete. ATTEMPT SUCCEEDS.
+2022_09_PHI_HOU,2822.0,2022,9,PHI,HOU,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 1-J.Hurts rushes up the middle. ATTEMPT SUCCEEDS.
+2022_09_TEN_KC,3689.0,2022,9,KC,TEN,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 15-P.Mahomes rushes left end. ATTEMPT SUCCEEDS.
+2022_10_IND_LV,2763.0,2022,10,IND,LV,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 2-M.Ryan pass to 28-J.Taylor is incomplete. ATTEMPT FAILS.
+2022_10_IND_LV,3110.0,2022,10,LV,IND,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 4-D.Carr pass to 17-D.Adams is incomplete. ATTEMPT FAILS.
+2022_10_IND_LV,3508.0,2022,10,IND,LV,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 2-M.Ryan pass to 28-J.Taylor is complete. ATTEMPT FAILS.
+2022_10_SEA_TB,3122.0,2022,10,SEA,TB,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 7-G.Smith pass to 19-P.Hart is incomplete. ATTEMPT FAILS.
+2022_11_DET_NYG,4048.0,2022,11,NYG,DET,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 8-D.Jones pass to 83-L.Cager is incomplete. ATTEMPT FAILS.
+2022_11_TEN_GB,2531.0,2022,11,GB,TEN,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 12-A.Rodgers pass to 33-A.Jones is complete. ATTEMPT SUCCEEDS.
+2022_12_BAL_JAX,3724.0,2022,12,BAL,JAX,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 8-L.Jackson pass to 89-M.Andrews is complete. ATTEMPT SUCCEEDS.
+2022_12_BAL_JAX,4081.0,2022,12,JAX,BAL,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 16-T.Lawrence pass to 7-Z.Jones is complete. ATTEMPT SUCCEEDS.
+2022_12_BUF_DET,3180.0,2022,12,DET,BUF,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 32-D.Swift rushes left end. ATTEMPT SUCCEEDS.
+2022_12_HOU_MIA,2720.0,2022,12,HOU,MIA,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 33-D.Ogunbowale rushes left guard. ATTEMPT FAILS.
+2022_12_HOU_MIA,3076.0,2022,12,HOU,MIA,pass,,0.0,True,False,L. Tunsil 78 Eligible Receiver TWO-POINT CONVERSION ATTEMPT. 3-K.Allen pass to 78-L.Tunsil is incomplete. ATTEMPT FAILS.
+2022_12_LAC_ARI,3961.0,2022,12,LAC,ARI,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 10-J.Herbert pass to 7-G.Everett is complete. ATTEMPT SUCCEEDS.
+2022_12_PIT_IND,3239.0,2022,12,PIT,IND,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 8-K.Pickett pass to 14-G.Pickens is complete. ATTEMPT SUCCEEDS.
+2022_13_CLE_HOU,3858.0,2022,13,HOU,CLE,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 3-K.Allen pass to 88-J.Akins is incomplete. ATTEMPT FAILS.
+2022_13_GB_CHI,3421.0,2022,13,GB,CHI,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 12-A.Rodgers pass to 89-M.Lewis is complete. ATTEMPT SUCCEEDS.
+2022_13_IND_DAL,2841.0,2022,13,IND,DAL,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 2-M.Ryan pass to 1-P.Campbell is incomplete. ATTEMPT FAILS. Injury Update: 3-A.Brown has an ankle injury and will not return to the game.
+2022_13_IND_DAL,3244.0,2022,13,DAL,IND,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 88-C.Lamb pass to 85-N.Brown is incomplete. ATTEMPT FAILS.
+2022_13_JAX_DET,2896.0,2022,13,JAX,DET,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 16-T.Lawrence pass to 39-J.Agnew is complete. ATTEMPT SUCCEEDS.
+2022_14_MIN_DET,2874.0,2022,14,MIN,DET,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 8-K.Cousins pass to 19-A.Thielen is complete. ATTEMPT FAILS. MIN-19-A.Thielen was injured during the play.
+2022_14_PHI_NYG,3885.0,2022,14,NYG,PHI,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 2-T.Taylor pass to 18-I.Hodgins is complete. ATTEMPT SUCCEEDS.
+2022_15_ARI_DEN,3655.0,2022,15,ARI,DEN,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 19-T.McSorley pass to 10-D.Hopkins is incomplete. ATTEMPT FAILS.
+2022_15_ATL_NO,3328.0,2022,15,ATL,NO,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 25-T.Allgeier rushes right end. ATTEMPT SUCCEEDS.
+2022_15_CIN_TB,2441.0,2022,15,CIN,TB,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 9-J.Burrow pass to 83-T.Boyd is incomplete. ATTEMPT FAILS.
+2022_15_CIN_TB,2669.0,2022,15,CIN,TB,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 9-J.Burrow pass to 85-T.Higgins is complete. ATTEMPT SUCCEEDS.
+2022_15_CIN_TB,4015.0,2022,15,TB,CIN,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 12-T.Brady pass to 13-M.Evans is incomplete. ATTEMPT FAILS.
+2022_15_KC_HOU,3140.0,2022,15,KC,HOU,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 15-P.Mahomes pass to 1-J.McKinnon is complete. ATTEMPT SUCCEEDS.
+2022_15_MIA_BUF,2373.0,2022,15,MIA,BUF,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 1-T.Tagovailoa pass to 17-J.Waddle is incomplete. ATTEMPT FAILS.
+2022_15_MIA_BUF,3740.0,2022,15,BUF,MIA,run,,0.0,True,False,"TWO-POINT CONVERSION ATTEMPT. 17-J.Allen rushes left tackle. ATTEMPT FAILS. The Replay Official reviewed the short of the goal line ruling, and the play was REVERSED. TWO-POINT CONVERSION ATTEMPT. 17-J.Allen rushes left tackle. ATTEMPT SUCCEEDS."
+2022_15_NE_LV,3564.0,2022,15,NE,LV,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 10-M.Jones pass to 16-J.Meyers is complete. ATTEMPT SUCCEEDS.
+2022_15_PHI_CHI,3875.0,2022,15,PHI,CHI,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 1-J.Hurts rushes left end. ATTEMPT SUCCEEDS. CHI-31-Ja.Jones was injured during the play. His return is Questionable.
+2022_16_ATL_BAL,1449.0,2022,16,BAL,ATL,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 2-T.Huntley rushes left guard. ATTEMPT SUCCEEDS.
+2022_16_BUF_CHI,2004.0,2022,16,BUF,CHI,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 17-J.Allen pass to 10-K.Shakir is complete. ATTEMPT SUCCEEDS.
+2022_16_CIN_NE,618.0,2022,16,CIN,NE,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 34-S.Perine rushes right guard. ATTEMPT FAILS.
+2022_16_CIN_NE,3299.0,2022,16,NE,CIN,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 10-M.Jones pass to 16-J.Meyers is incomplete. ATTEMPT FAILS.
+2022_16_DEN_LA,3341.0,2022,16,DEN,LA,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 28-L.Murray rushes up the middle. ATTEMPT SUCCEEDS.
+2022_16_DET_CAR,2601.0,2022,16,DET,CAR,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 42-J.Jackson rushes right tackle. ATTEMPT FAILS.
+2022_16_HOU_TEN,3395.0,2022,16,HOU,TEN,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 10-D.Mills pass to 19-A.Rodgers is incomplete. ATTEMPT FAILS.
+2022_16_NYG_MIN,3966.0,2022,16,NYG,MIN,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 8-D.Jones pass to 82-D.Bellinger is complete. ATTEMPT SUCCEEDS.
+2022_16_WAS_SF,3537.0,2022,16,WAS,SF,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 11-C.Wentz is sacked. ATTEMPT FAILS.
+2022_17_CAR_TB,3468.0,2022,17,TB,CAR,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 12-T.Brady pass to 14-C.Godwin is complete. ATTEMPT SUCCEEDS.
+2022_18_CLE_PIT,3578.0,2022,18,PIT,CLE,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 8-K.Pickett pass to 18-D.Johnson is complete. ATTEMPT SUCCEEDS.
+2022_18_HOU_IND,3966.0,2022,18,HOU,IND,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 10-D.Mills pass to 88-J.Akins is complete. ATTEMPT SUCCEEDS.
+2022_18_LAC_DEN,3619.0,2022,18,LAC,DEN,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 4-C.Daniel pass to 5-J.Palmer is complete. ATTEMPT SUCCEEDS.
+2022_18_MIN_CHI,1665.0,2022,18,CHI,MIN,pass,,0.0,True,False,"TWO-POINT CONVERSION ATTEMPT. 17-T.Boyle pass to 85-C.Kmet is incomplete. ATTEMPT FAILS. Penalty on CHI-72-A.Leatherwood, Illegal Formation, declined."
+2022_18_NE_BUF,3087.0,2022,18,NE,BUF,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 10-M.Jones pass to 38-R.Stevenson is incomplete. ATTEMPT FAILS.
+2022_18_NYG_PHI,3503.0,2022,18,NYG,PHI,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 12-D.Webb pass to 84-M.Johnson is incomplete. ATTEMPT FAILS.
+2022_19_BAL_CIN,2322.0,2022,19,CIN,BAL,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 9-J.Burrow pass to 85-T.Higgins is complete. ATTEMPT SUCCEEDS.
+2022_19_DAL_TB,3139.0,2022,19,TB,DAL,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 12-T.Brady pass to 14-C.Godwin is incomplete. ATTEMPT FAILS.
+2022_19_DAL_TB,4153.0,2022,19,TB,DAL,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 12-T.Brady pass to 13-M.Evans is complete. ATTEMPT SUCCEEDS.
+2022_19_LAC_JAX,3976.0,2022,19,JAX,LAC,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 16-T.Lawrence rushes up the middle. ATTEMPT SUCCEEDS.
+2022_19_MIA_BUF,2381.0,2022,19,MIA,BUF,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 19-S.Thompson pass to 10-T.Hill is complete. ATTEMPT SUCCEEDS. Pass caught 3 yds. into end zone.
+2022_19_SEA_SF,2969.0,2022,19,SF,SEA,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 13-B.Purdy pass to 85-G.Kittle is complete. ATTEMPT SUCCEEDS.
+2022_19_SEA_SF,4111.0,2022,19,SEA,SF,pass,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 7-G.Smith pass to 14-D.Metcalf is incomplete. ATTEMPT FAILS.
+2022_22_KC_PHI,3686.0,2022,22,PHI,KC,run,,0.0,True,False,TWO-POINT CONVERSION ATTEMPT. 1-J.Hurts rushes left end. ATTEMPT SUCCEEDS.

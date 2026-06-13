@@ -1,0 +1,9 @@
+table,rows,columns,seasons,teams,file_size_mb
+identity_metrics,2720,25,4,32.0,0.198
+identity_cards,319,25,4,32.0,0.043
+contextual_interactions,76924,33,4,32.0,6.023
+contextual_shift_cards,3765,33,4,32.0,0.414
+contextual_shift_summary,1379,34,4,32.0,0.178
+team_report_index,128,7,4,32.0,0.005
+season_metadata,4,12,4,,0.008
+exact_personnel_packages,6287,16,4,32.0,0.171
